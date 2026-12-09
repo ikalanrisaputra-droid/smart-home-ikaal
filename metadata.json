@@ -1,0 +1,6 @@
+{
+  "name": "Panel Kontrol Smart Home",
+  "description": "Dashboard kontrol perangkat rumah tangga dan pemantauan suhu ruangan secara real-time berbasis protokol MQTT WebSocket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
