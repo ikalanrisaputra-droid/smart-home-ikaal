@@ -176,9 +176,24 @@ export default function App() {
         {/* 1. Header & Banner Status Koneksi */}
         <header className="space-y-3.5">
           <div className="flex flex-wrap items-center justify-between gap-3">
-            <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-[#F5EFEA] whitespace-nowrap shrink-0">
-              Panel Kontrol Smart Home
-            </h1>
+            <div>
+              <h1 className="text-xl sm:text-2xl font-bold tracking-tight text-[#F5EFEA] whitespace-nowrap shrink-0">
+                Panel Kontrol Smart Home
+              </h1>
+              <p className="mt-0.5 text-xs text-[#A69586]">
+                Pembuat:{' '}
+                <span className="font-semibold text-[#E5D9CE]">
+                  IKAL ANRI SAPUTRA
+                </span>
+                <span className="mx-2 text-[#4E3C2E]" aria-hidden="true">
+                  ·
+                </span>
+                Pembimbing:{' '}
+                <span className="font-semibold text-[#E5D9CE]">
+                  PAK UCOK S.KOM., M.T.
+                </span>
+              </p>
+            </div>
 
             {/* View Switcher + Voice Control + Topic Settings */}
             <div className="flex flex-wrap items-center gap-2.5">
@@ -557,7 +572,26 @@ export default function App() {
           )}
         </main>
 
-        <footer className="mt-6 border-t border-[#261D17] pt-4 text-xs text-[#A69586]">
+        <footer className="mt-6 space-y-3 border-t border-[#261D17] pt-4 text-xs text-[#A69586]">
+          <div className="grid grid-cols-1 gap-2 rounded-lg border border-[#2E221A] bg-[#140F0C] px-4 py-3 sm:grid-cols-2">
+            <div>
+              <span className="text-[11px] uppercase tracking-wider text-[#8C7A6B]">
+                Nama Pembuat
+              </span>
+              <p className="mt-0.5 font-semibold text-[#F5EFEA]">
+                IKAL ANRI SAPUTRA
+              </p>
+            </div>
+            <div>
+              <span className="text-[11px] uppercase tracking-wider text-[#8C7A6B]">
+                Pembimbing
+              </span>
+              <p className="mt-0.5 font-semibold text-[#F5EFEA]">
+                PAK UCOK S.KOM., M.T.
+              </p>
+            </div>
+          </div>
+
           <div className="flex flex-wrap items-center justify-between gap-2">
             <span>
               Namespace aktif:{' '}
